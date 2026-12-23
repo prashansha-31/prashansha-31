@@ -1,0 +1,67 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#58a6ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <path id="orb1" d="M 190,150 m -120,0 a 120,44 0 1,0 240,0 a 120,44 0 1,0 -240,0"/>
+    <path id="orb2" d="M 190,150 m -105,0 a 105,40 0 1,0 210,0 a 105,40 0 1,0 -210,0"/>
+    <path id="orb3" d="M 190,150 m -112,0 a 112,42 0 1,0 224,0 a 112,42 0 1,0 -224,0"/>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+  </style>
+
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Left: Animated 3-Ring Orbital Core -->
+  <circle cx="190" cy="150" r="88" fill="url(#coreGlow)"/>
+
+  <g>
+    <ellipse cx="190" cy="150" rx="120" ry="44" stroke="#39d353" stroke-opacity="0.42" stroke-width="1.2" fill="none"/>
+    <circle r="5.5" fill="#39d353">
+      <animateMotion dur="6s" repeatCount="indefinite"><mpath href="#orb1"/></animateMotion>
+    </circle>
+    <circle r="4" fill="#7ee787">
+      <animateMotion dur="6s" begin="-3s" repeatCount="indefinite"><mpath href="#orb1"/></animateMotion>
+    </circle>
+  </g>
+
+  <g transform="rotate(60 190 150)">
+    <ellipse cx="190" cy="150" rx="105" ry="40" stroke="#58a6ff" stroke-opacity="0.45" stroke-width="1.2" fill="none"/>
+    <circle r="5.5" fill="#58a6ff">
+      <animateMotion dur="7.5s" repeatCount="indefinite"><mpath href="#orb2"/></animateMotion>
+    </circle>
+  </g>
+
+  <g transform="rotate(-60 190 150)">
+    <ellipse cx="190" cy="150" rx="112" ry="42" stroke="#2ea043" stroke-opacity="0.4" stroke-width="1.2" fill="none"/>
+    <circle r="5" fill="#79c0ff">
+      <animateMotion dur="8.5s" repeatCount="indefinite"><mpath href="#orb3"/></animateMotion>
+    </circle>
+  </g>
+
+  <circle cx="190" cy="150" r="34" fill="#161b22" stroke="#39d353" stroke-width="1.8">
+    <animate attributeName="r" values="32;35.5;32" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="190" y="147" text-anchor="middle" fill="#f0f6fc" font-size="14" font-weight="800" class="mono">AI · DL</text>
+  <text x="190" y="164" text-anchor="middle" fill="#39d353" font-size="10" class="mono">STACK</text>
+
+  <!-- Right: 3 Clean Tech Stack Tiers -->
+  <rect x="374" y="24" width="796" height="76" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1.2"/>
+  <rect x="374" y="24" width="4.5" height="76" rx="2.25" fill="#39d353"/>
+  <text x="398" y="51" fill="#58a6ff" font-size="14" font-weight="600" class="sans">Deep Learning, Audio AI &amp; Generative Models</text>
+  <text x="398" y="79" fill="#c9d1d9" font-size="12.5" class="mono">PyTorch  ·  Resemblyzer  ·  Spectral U-Net &amp; GRU  ·  Scikit-Learn  ·  Groq LPU  ·  Gemini AI  ·  NLP</text>
+
+  <rect x="374" y="112" width="796" height="76" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1.2"/>
+  <rect x="374" y="112" width="4.5" height="76" rx="2.25" fill="#58a6ff"/>
+  <text x="398" y="139" fill="#58a6ff" font-size="14" font-weight="600" class="sans">Full-Stack Engineering &amp; High-Speed APIs</text>
+  <text x="398" y="167" fill="#c9d1d9" font-size="12.5" class="mono">Python  ·  FastAPI  ·  TypeScript  ·  React 19  ·  Vite  ·  JavaScript  ·  Flask  ·  HTML5 / CSS3</text>
+
+  <rect x="374" y="200" width="796" height="76" rx="10" fill="#161b22" stroke="#21262d" stroke-width="1.2"/>
+  <rect x="374" y="200" width="4.5" height="76" rx="2.25" fill="#2ea043"/>
+  <text x="398" y="227" fill="#58a6ff" font-size="14" font-weight="600" class="sans">Cloud Infrastructure, DevOps &amp; Embedded Systems</text>
+  <text x="398" y="255" fill="#c9d1d9" font-size="12.5" class="mono">Docker  ·  Firebase Auth  ·  Render &amp; Vercel  ·  Terraform (HCL)  ·  GitHub Actions  ·  C++ / IoT</text>
+</svg>

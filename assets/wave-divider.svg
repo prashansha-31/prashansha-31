@@ -1,0 +1,36 @@
+<svg width="1200" height="44" viewBox="0 0 1200 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#39d353" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#39d353" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#2ea043" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#58a6ff" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#39d353" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="wc"><rect width="1200" height="44"/></clipPath>
+  </defs>
+  <g clip-path="url(#wc)">
+    <g>
+      <path d="M-600 22 Q-450 6 -300 22 T0 22 T300 22 T600 22 T900 22 T1200 22 T1500 22 T1800 22" stroke="url(#w1)" stroke-width="2" fill="none"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="600 0" dur="7.5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <path d="M-600 22 Q-450 38 -300 22 T0 22 T300 22 T600 22 T900 22 T1200 22 T1500 22 T1800 22" stroke="url(#w2)" stroke-width="1.5" fill="none"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9.5s" repeatCount="indefinite"/>
+    </g>
+    <circle r="3" fill="#39d353" opacity="0.9">
+      <animate attributeName="cx" values="60;1140;60" dur="8.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="22;13;22;31;22" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2.8" fill="#58a6ff" opacity="0.9">
+      <animate attributeName="cx" values="1140;60;1140" dur="10.5s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="22;31;22;13;22" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

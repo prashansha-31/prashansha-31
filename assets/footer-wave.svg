@@ -1,0 +1,36 @@
+<svg width="1200" height="140" viewBox="0 0 1200 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#238636" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#39d353" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#2ea043" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#39d353" stop-opacity="0.20"/>
+    </linearGradient>
+    <clipPath id="fClip"><rect x="1.5" y="1.5" width="1197" height="137" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="140" fill="#0d1117"/>
+
+    <g>
+      <path d="M-600 90 Q-450 58 -300 90 T0 90 T300 90 T600 90 T900 90 T1200 90 T1500 90 T1800 90 V150 H-600 Z" fill="url(#fWave1)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="600 0" dur="10s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <path d="M-600 102 Q-450 124 -300 102 T0 102 T300 102 T600 102 T900 102 T1200 102 T1500 102 T1800 102 V150 H-600 Z" fill="url(#fWave2)"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="13s" repeatCount="indefinite"/>
+    </g>
+
+    <text x="600" y="58" text-anchor="middle" fill="#f0f6fc" font-size="20" font-weight="700" class="sans">Thanks for stopping by — let's build intelligent systems together</text>
+    <text x="600" y="88" text-anchor="middle" fill="#8b949e" font-size="13" class="mono"><tspan fill="#39d353">@prashansha-31</tspan>  ·  GLA University  ·  Open to AI/ML Research &amp; Engineering</text>
+  </g>
+  <rect x="1.5" y="1.5" width="1197" height="137" rx="14" stroke="#30363d" stroke-width="1.2"/>
+</svg>
